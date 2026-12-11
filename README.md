@@ -23,3 +23,5 @@ Project 6: Chapter 10 - Artificial Neural Networks <br>
 In this project one will learn to create artificial neural networks using tensorflow and keras for handwritten digit recognition. The MNIST data is used for the purpose of training and testing. Topics covered include working with images, creating multilayer perceptron, playing with learning rate, parameter tuning, early stopping and tensorboard. <br>
 Project 7: Chapter 16 - Natural Language Processing <br>
 This project deals with natural language processing for solving a spam detection problem on SMS data. Here need to separate spam messages from the normal or ham messages. This involves looking at the data, cleaning, preprocessing, tokenization, getting Bag-of-Words features, converting the text into numbers and feeding it to a neural network classifier. Evaluation of the model is done through confusion matrix and other metrics. <br>
+Google Link <br>
+https://drive.google.com/drive/folders/1XnSuGWzNl9NQbm2bj41EoyXgUoajzFLE?usp=drive_link
